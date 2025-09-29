@@ -1,0 +1,1796 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Blog-Insights - Carefree Slow Stinkbug</title>
+    <meta
+      property="og:title"
+      content="Blog-Insights - Carefree Slow Stinkbug"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {
+        line-height: 1.15;
+      }
+      body {
+        margin: 0;
+      }
+      * {
+        box-sizing: border-box;
+        border-width: 0;
+        border-style: solid;
+        -webkit-font-smoothing: antialiased;
+      }
+      p,
+      li,
+      ul,
+      pre,
+      div,
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      figure,
+      blockquote,
+      figcaption {
+        margin: 0;
+        padding: 0;
+      }
+      button {
+        background-color: transparent;
+      }
+      button,
+      input,
+      optgroup,
+      select,
+      textarea {
+        font-family: inherit;
+        font-size: 100%;
+        line-height: 1.15;
+        margin: 0;
+      }
+      button,
+      select {
+        text-transform: none;
+      }
+      button,
+      [type="button"],
+      [type="reset"],
+      [type="submit"] {
+        -webkit-appearance: button;
+        color: inherit;
+      }
+      button::-moz-focus-inner,
+      [type="button"]::-moz-focus-inner,
+      [type="reset"]::-moz-focus-inner,
+      [type="submit"]::-moz-focus-inner {
+        border-style: none;
+        padding: 0;
+      }
+      button:-moz-focus,
+      [type="button"]:-moz-focus,
+      [type="reset"]:-moz-focus,
+      [type="submit"]:-moz-focus {
+        outline: 1px dotted ButtonText;
+      }
+      a {
+        color: inherit;
+        text-decoration: inherit;
+      }
+      pre {
+        white-space: normal;
+      }
+      input {
+        padding: 2px 4px;
+      }
+      img {
+        display: block;
+      }
+      details {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      [data-thq="accordion"] [data-thq="accordion-content"] {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-in-out;
+        padding: 0;
+      }
+      [data-thq="accordion"]
+        details[data-thq="accordion-trigger"][open]
+        + [data-thq="accordion-content"] {
+        max-height: 1000vh;
+      }
+      details[data-thq="accordion-trigger"][open]
+        summary
+        [data-thq="accordion-icon"] {
+        transform: rotate(180deg);
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 1rem;
+      }
+
+      body {
+        font-weight: 400;
+        font-style: normal;
+        text-decoration: undefined;
+        text-transform: undefined;
+        letter-spacing: normal;
+        line-height: 1.55;
+        color: var(--color-on-surface);
+        background: var(--color-surface);
+
+        fill: var(--color-on-surface);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./blog-insights.css" rel="stylesheet" />
+
+      <div class="blog-insights-container10">
+        <navigation-wrapper class="navigation-wrapper">
+          <!--Navigation component-->
+          <div class="navigation-container1">
+            <div class="navigation-container2">
+              <div class="navigation-container3">
+                <script defer="" data-name="navigation">
+                  (function () {
+                    // Mobile menu toggle functionality
+                    const mobileToggle =
+                      document.getElementById("mobileToggle");
+                    const mobileMenuOverlay =
+                      document.getElementById("mobileMenuOverlay");
+
+                    function toggleMobileMenu() {
+                      mobileToggle.classList.toggle("active");
+                      mobileMenuOverlay.classList.toggle("active");
+                      document.body.style.overflow =
+                        mobileMenuOverlay.classList.contains("active")
+                          ? "hidden"
+                          : "";
+                    }
+
+                    mobileToggle.addEventListener("click", toggleMobileMenu);
+
+                    // Close mobile menu when clicking overlay
+                    mobileMenuOverlay.addEventListener("click", (e) => {
+                      if (e.target === mobileMenuOverlay) {
+                        toggleMobileMenu();
+                      }
+                    });
+
+                    // Close mobile menu when clicking on links
+                    const mobileLinks = document.querySelectorAll(
+                      ".navigation-mobile-link"
+                    );
+                    mobileLinks.forEach((link) => {
+                      link.addEventListener("click", () => {
+                        if (mobileMenuOverlay.classList.contains("active")) {
+                          toggleMobileMenu();
+                        }
+                      });
+                    });
+
+                    // Theme toggle functionality
+                    const themeToggle = document.getElementById("themeToggle");
+                    let isDark =
+                      localStorage.getItem("theme") === "dark" ||
+                      (!localStorage.getItem("theme") &&
+                        window.matchMedia("(prefers-color-scheme: dark)")
+                          .matches);
+
+                    function setTheme(dark) {
+                      isDark = dark;
+                      document.documentElement.classList.toggle(
+                        "dark-theme",
+                        dark
+                      );
+                      themeToggle.classList.toggle("dark", dark);
+                      localStorage.setItem("theme", dark ? "dark" : "light");
+                    }
+
+                    // Initialize theme
+                    setTheme(isDark);
+
+                    themeToggle.addEventListener("click", () => {
+                      setTheme(!isDark);
+                    });
+
+                    // Navigation scroll effect
+                    let lastScrollY = window.scrollY;
+                    const navigation =
+                      document.querySelector(".navigation-main");
+
+                    window.addEventListener("scroll", () => {
+                      const currentScrollY = window.scrollY;
+
+                      // Add scrolled class for background opacity
+                      if (currentScrollY > 50) {
+                        navigation.classList.add("scrolled");
+                      } else {
+                        navigation.classList.remove("scrolled");
+                      }
+
+                      lastScrollY = currentScrollY;
+                    });
+
+                    // Close mobile menu on escape key
+                    document.addEventListener("keydown", (e) => {
+                      if (
+                        e.key === "Escape" &&
+                        mobileMenuOverlay.classList.contains("active")
+                      ) {
+                        toggleMobileMenu();
+                      }
+                    });
+
+                    // Handle resize to close mobile menu on larger screens
+                    window.addEventListener("resize", () => {
+                      if (
+                        window.innerWidth > 991 &&
+                        mobileMenuOverlay.classList.contains("active")
+                      ) {
+                        toggleMobileMenu();
+                      }
+                    });
+                  })();
+                </script>
+              </div>
+            </div>
+            <nav class="navigation-main">
+              <div class="navigation-container">
+                <a href="index.html">
+                  <div
+                    aria-label="mycrochip homepage"
+                    class="navigation-navigation-logo navigation-logo"
+                  >
+                    <div class="navigation-logo-symbol">
+                      <span class="navigation-logo-text">MOW</span>
+                    </div>
+                    <div class="navigation-brand-text">
+                      <span class="navigation-brand-name">mycrochip</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="navigation-menu">
+                  <ul class="navigation-list">
+                    <li class="navigation-item">
+                      <a href="portfolio.html">
+                        <div
+                          class="navigation-navigation-link1 navigation-link"
+                        >
+                          <span>Portfolio</span>
+                        </div>
+                      </a>
+                    </li>
+                    <li class="navigation-item">
+                      <a href="blog-insights.html">
+                        <div
+                          class="navigation-navigation-link2 navigation-link"
+                        >
+                          <span>Blog / Insights</span>
+                        </div>
+                      </a>
+                    </li>
+                    <li class="navigation-item">
+                      <a href="#about">
+                        <div class="navigation-link"><span>About</span></div>
+                      </a>
+                    </li>
+                    <li class="navigation-item">
+                      <a href="#contact">
+                        <div class="navigation-link"><span>Contact</span></div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="navigation-actions">
+                  <button
+                    id="themeToggle"
+                    aria-label="Toggle dark/light theme"
+                    class="navigation-theme-toggle"
+                  >
+                    <div
+                      class="navigation-navigation-theme-icon1 navigation-theme-light"
+                    >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <circle cx="12" cy="12" r="4"></circle>
+                          <path
+                            d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+                          ></path>
+                        </g>
+                      </svg>
+                    </div>
+                    <div class="navigation-navigation-theme-icon2">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+                        ></path>
+                      </svg>
+                    </div>
+                  </button>
+                  <button
+                    id="mobileToggle"
+                    aria-label="Toggle navigation menu"
+                    class="navigation-mobile-toggle"
+                  >
+                    <div
+                      class="navigation-navigation-mobile-icon1 navigation-mobile-menu"
+                    >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M4 5h16M4 12h16M4 19h16"
+                        ></path>
+                      </svg>
+                    </div>
+                    <div class="navigation-navigation-mobile-icon2">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M18 6L6 18M6 6l12 12"
+                        ></path>
+                      </svg>
+                    </div>
+                  </button>
+                </div>
+              </div>
+              <div
+                id="mobileMenuOverlay"
+                class="navigation-mobile-menu-overlay"
+              >
+                <div class="navigation-mobile-menu-content">
+                  <ul class="navigation-mobile-list">
+                    <li class="navigation-mobile-item">
+                      <a href="#">
+                        <div class="navigation-mobile-link">
+                          <span>Portfolio</span>
+                        </div>
+                      </a>
+                    </li>
+                    <li class="navigation-mobile-item">
+                      <a href="#">
+                        <div class="navigation-mobile-link">
+                          <span>Blog / Insights</span>
+                        </div>
+                      </a>
+                    </li>
+                    <li class="navigation-mobile-item">
+                      <a href="#about">
+                        <div class="navigation-mobile-link">
+                          <span>About</span>
+                        </div>
+                      </a>
+                    </li>
+                    <li class="navigation-mobile-item">
+                      <a href="#contact">
+                        <div class="navigation-mobile-link">
+                          <span>Contact</span>
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </navigation-wrapper>
+        <div class="blog-insights-container11">
+          <div class="blog-insights-container12">
+            <style>
+              @keyframes fadeIn {
+                from {
+                  opacity: 0;
+                  transform: translateY(20px);
+                }
+                to {
+                  opacity: 1;
+                  transform: translateY(0);
+                }
+              }
+            </style>
+          </div>
+        </div>
+        <div class="blog-insights-container13">
+          <div class="blog-insights-container14">
+            <style>
+              * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+              }
+            </style>
+          </div>
+        </div>
+        <div class="blog-insights-container15">
+          <div class="blog-insights-container16">
+            <script defer="" data-name="blog-page-interactions">
+              (function(){
+                // Smooth scroll animations on scroll
+                const observeElements = () => {
+                  const observer = new IntersectionObserver(
+                    (entries) => {
+                      entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                          entry.target.classList.add('visible')
+                        }
+                      })
+                    },
+                    {
+                      threshold: 0.1,
+                      rootMargin: '0px 0px -50px 0px',
+                    }
+                  )
+
+                  // Observe all animated elements
+                  const animatedElements = document.querySelectorAll(
+                    '.scroll-animate, .blog-preview-card, .metric-item, .focus-item'
+                  )
+                  animatedElements.forEach((el) => {
+                    el.classList.add('scroll-animate')
+                    observer.observe(el)
+                  })
+                }
+
+                // Contact form handling
+                const handleContactForm = () => {
+                  const form = document.getElementById('contactForm')
+                  if (!form) return
+
+                  form.addEventListener('submit', (e) => {
+                    e.preventDefault()
+
+                    const formData = new FormData(form)
+                    const name = formData.get('name')
+                    const email = formData.get('email')
+                    const message = formData.get('message')
+
+                    // Basic validation
+                    if (!name || !email || !message) {
+                      alert(
+                        'Please complete all required fields and provide a valid email address.'
+                      )
+                      return
+                    }
+
+                    // Simulate form submission
+                    const submitButton = form.querySelector('button[type='submit']')
+                    const originalText = submitButton.textContent
+
+                    submitButton.textContent = 'Sending...'
+                    submitButton.disabled = true
+
+                    setTimeout(() => {
+                      alert(
+                        'Thank you — your message has been sent. I'll review and reply within 48 hours.'
+                      )
+                      form.reset()
+                      submitButton.textContent = originalText
+                      submitButton.disabled = false
+                    }, 1500)
+                  })
+                }
+
+                // Parallax effect for hero video
+                const handleParallax = () => {
+                  const heroVideo = document.querySelector('.hero-video')
+                  if (!heroVideo) return
+
+                  window.addEventListener('scroll', () => {
+                    const scrolled = window.pageYOffset
+                    const rate = scrolled * -0.5
+                    heroVideo.style.transform = `translateY(${rate}px)`
+                  })
+                }
+
+                // Card hover effects
+                const enhanceCardInteractions = () => {
+                  const cards = document.querySelectorAll(
+                    '.blog-preview-card, .fun-fact-card, .contact-cta-card'
+                  )
+
+                  cards.forEach((card) => {
+                    card.addEventListener('mouseenter', () => {
+                      card.style.transform = 'translateY(-4px)'
+                    })
+
+                    card.addEventListener('mouseleave', () => {
+                      card.style.transform = 'translateY(0)'
+                    })
+                  })
+                }
+
+                // Stagger animation for blog cards
+                const staggerBlogCards = () => {
+                  const blogCards = document.querySelectorAll('.blog-preview-card')
+
+                  blogCards.forEach((card, index) => {
+                    card.style.animationDelay = `${index * 100}ms`
+                  })
+                }
+
+                // Initialize all interactions
+                const initializeInteractions = () => {
+                  observeElements()
+                  handleContactForm()
+                  handleParallax()
+                  enhanceCardInteractions()
+                  staggerBlogCards()
+                }
+
+                // Run when page loads
+                initializeInteractions()
+              })()
+            </script>
+          </div>
+        </div>
+        <div class="page-container">
+          <section id="hero" class="hero-section1">
+            <div class="hero-background">
+              <video
+                autoplay="true"
+                muted="true"
+                loop="true"
+                playsinline="true"
+                src="https://videos.pexels.com/video-files/5028622/5028622-hd_1920_1080_25fps.mp4"
+                class="hero-video"
+              ></video>
+              <div class="hero-overlay1"></div>
+            </div>
+            <div class="hero-container1">
+              <div class="hero-content2">
+                <div class="hero-text">
+                  <h1 class="blog-insights-hero-title hero-title">
+                    <span>Hi, I'm&nbsp;</span>
+                    <span class="blog-insights-text11">Michael</span>
+                    <span>Oluwatobi Wahab.</span>
+                  </h1>
+                  <p class="hero-subtitle">
+                    <span></span>
+                    <span class="blog-insights-text14">
+                      Cloud &amp; Data Enthusiast | Core Banking Analyst |
+                      Education-focused
+                    </span>
+                    <span class="blog-insights-text15">&nbsp;Technologist</span>
+                    <span></span>
+                    Cloud &amp; Data Enthusiast | Core Banking Analyst |
+                    Education-focused Technologist
+                  </p>
+                  <div class="hero-microcopy">
+                    <p>
+                      Trusted by financial and education partners to translate
+                      data and cloud strategy into reliable, scalable systems. I
+                      build practical tech solutions that improve learning
+                      outcomes and operational resilience.
+                    </p>
+                  </div>
+                  <div class="hero-actions1">
+                    <button class="btn btn-primary">View My Work</button>
+                    <button class="blog-insights-btn2 btn btn-outline">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <path
+                            d="M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+                          ></path>
+                          <path d="m7 10l5 5l5-5"></path>
+                        </g>
+                      </svg>
+                      <span>Download Resume</span>
+                    </button>
+                  </div>
+                  <div class="hero-secondary">
+                    <a
+                      href="https://#blog"
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      class="blog-insights-btn3 btn btn-link"
+                    >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"
+                        ></path>
+                      </svg>
+                      <span>
+                        Explore Insights — Blog &amp; Perspectives (Coming Soon)
+                      </span>
+                    </a>
+                  </div>
+                </div>
+                <div class="hero-image2">
+                  <div class="image-container">
+                    <div class="image-overlay"></div>
+                    <img
+                      src="https://images.pexels.com/photos/28442318/pexels-photo-28442318.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                      alt="Michael Oluwatobi Wahab - Professional Portrait"
+                      class="professional-headshot"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section id="about" class="about-section">
+            <div class="about-container1">
+              <div class="about-content1">
+                <div class="about-main">
+                  <h2 class="section-title">About Michael</h2>
+                  <div class="about-bio">
+                    <p>
+                      Michael Oluwatobi Wahab (M.O.W.) is a
+                      cloud-and-data-focused professional with a track record of
+                      delivering reliable, scalable solutions across education
+                      and financial services. Combining hands-on core-banking
+                      experience with cloud engineering fundamentals and
+                      data-driven problem solving, Michael designs systems that
+                      prioritize security, performance, and measurable impact.
+                    </p>
+                    <p>
+                      He brings a thoughtful, methodical approach to
+                      projects—balancing technical rigor with clear stakeholder
+                      communication—to help organizations modernize
+                      infrastructure and extract actionable insights from their
+                      data.
+                    </p>
+                  </div>
+                  <div class="gcgo-statement">
+                    <h3>GCGO — Why Education Matters</h3>
+                    <div class="gcgo-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <path
+                            d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0zM22 10v6"
+                          ></path>
+                          <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+                        </g>
+                      </svg>
+                    </div>
+                    <p>
+                      Michael's work is driven by a deep conviction that
+                      accessible, well-engineered technology accelerates
+                      learning outcomes. He champions solutions that remove
+                      friction for teachers and students, improve data
+                      visibility for administrators, and create equitable access
+                      to quality educational tools.
+                    </p>
+                  </div>
+                </div>
+                <div class="about-sidebar">
+                  <div class="fun-fact-card">
+                    <h3>Fun Fact</h3>
+                    <p>
+                      Before moving into cloud and finance, Michael taught
+                      primary school in Nigeria for six years—he still
+                      prototypes classroom tools and educational workflows in
+                      his spare time.
+                    </p>
+                  </div>
+                  <div class="tech-stack1">
+                    <div class="tech-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9"
+                        ></path>
+                      </svg>
+                      <span>Cloud</span>
+                    </div>
+                    <div class="tech-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                          <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                          <path d="M3 12a9 3 0 0 0 18 0"></path>
+                        </g>
+                      </svg>
+                      <span>Data</span>
+                    </div>
+                    <div class="tech-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <path
+                            d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0zM22 10v6"
+                          ></path>
+                          <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+                        </g>
+                      </svg>
+                      <span>EdTech</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section id="vision" class="vision-section1">
+            <div class="vision-background">
+              <img
+                src="https://images.pexels.com/photos/28767589/pexels-photo-28767589.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                alt="Technology Abstract Background"
+                class="vision-bg-image"
+              />
+              <div class="vision-overlay1"></div>
+            </div>
+            <div class="vision-container1">
+              <div class="vision-content1">
+                <div class="vision-main">
+                  <h2 class="section-title">Vision</h2>
+                  <div class="vision-statement">
+                    <div class="vision-icon">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <circle cx="12" cy="12" r="10"></circle>
+                          <circle cx="12" cy="12" r="6"></circle>
+                          <circle cx="12" cy="12" r="2"></circle>
+                        </g>
+                      </svg>
+                    </div>
+                    <p>
+                      I design resilient cloud and data platforms that unlock
+                      measurable impact for education and financial services
+                      across Africa. By combining engineering rigor with
+                      user-centered product thinking, I build systems that
+                      scale, secure learner data, and surface actionable
+                      insights for educators and decision-makers.
+                    </p>
+                  </div>
+                </div>
+                <div class="vision-details">
+                  <div class="whats-next">
+                    <h3>What's Next</h3>
+                    <p>
+                      Currently transitioning into Cloud &amp; Data Engineering
+                      to design scalable, impactful solutions. Short-term focus:
+                      adopt cloud-native patterns, automated data pipelines, and
+                      observability to improve reliability and time-to-insight.
+                    </p>
+                    <div class="goals-timeline">
+                      <div class="goal-item">
+                        <span class="goal-timeframe">Mid-term</span>
+                        <span class="goal-text">
+                          Lead cross-functional engineering teams delivering
+                          analytics-first products for schools and banks
+                        </span>
+                      </div>
+                      <div class="goal-item">
+                        <span class="goal-timeframe">Long-term</span>
+                        <span class="goal-text">
+                          Architect platform-level solutions that democratize
+                          access to quality education and financial services
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="success-metrics">
+                    <h3>How I Measure Success</h3>
+                    <div class="metrics-grid1">
+                      <div class="metric-item">
+                        <strong>Adoption</strong>
+                        <span>
+                          Percentage of target users actively using solutions
+                        </span>
+                      </div>
+                      <div class="metric-item">
+                        <strong>Reliability</strong>
+                        <span>
+                          Measurable uptime and reduced incident cycle time
+                        </span>
+                      </div>
+                      <div class="metric-item">
+                        <strong>Impact</strong>
+                        <span>
+                          Improvements in educational outcomes or operational
+                          efficiency
+                        </span>
+                      </div>
+                      <div class="metric-item">
+                        <strong>Cost-efficiency</strong>
+                        <span>
+                          Optimized cloud spend while maintaining performance
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="focus-areas">
+                    <h3>Core Focus Areas</h3>
+                    <div class="focus-list">
+                      <span class="focus-item">
+                        Cloud Architecture &amp; Automation
+                      </span>
+                      <span class="focus-item">
+                        Data Engineering &amp; Analytics
+                      </span>
+                      <span class="focus-item">Secure Platform Design</span>
+                      <span class="focus-item">
+                        Scalable Integrations for EdTech &amp; FinTech
+                      </span>
+                      <span class="focus-item">
+                        Team Leadership &amp; Knowledge Transfer
+                      </span>
+                    </div>
+                  </div>
+                  <div class="invitation">
+                    <p>
+                      If you're building education or financial solutions that
+                      need a dependable cloud + data partner, let's explore how
+                      I can help turn your vision into a secure, scalable
+                      reality.
+                    </p>
+                    <button class="btn btn-primary">Let's Connect</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section id="blog" class="blog-section">
+            <div class="blog-container1">
+              <div class="blog-header">
+                <h2 class="section-title">Blog &amp; Insights — Coming Soon</h2>
+                <p class="section-subtitle">
+                  Thoughtful, concise posts focused on Cloud &amp; Data
+                  Engineering, EdTech product thinking, and practical lessons
+                  from enterprise banking transformations.
+                </p>
+              </div>
+              <div class="blog-grid">
+                <article class="blog-preview-card featured">
+                  <div class="card-image">
+                    <img
+                      src="https://images.pexels.com/photos/270549/pexels-photo-270549.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                      alt="From Classroom to Cloud"
+                    />
+                  </div>
+                  <div class="card-content">
+                    <span class="card-category">Cloud Architecture</span>
+                    <h3>
+                      From Classroom to Cloud — Scaling Learning Platforms
+                    </h3>
+                    <p>
+                      A practical roadmap outlining how small educational
+                      programs can migrate to scalable cloud infrastructure
+                      without disrupting learners. Includes cost patterns, quick
+                      wins, and a checklist for secure rollouts.
+                    </p>
+                    <div class="card-meta">
+                      <span class="read-time">8 min read</span>
+                      <span class="coming-soon">Coming Soon</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="blog-preview-card">
+                  <div class="card-image">
+                    <img
+                      src="https://images.pexels.com/photos/6477208/pexels-photo-6477208.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                      alt="Core Banking Lessons"
+                    />
+                  </div>
+                  <div class="card-content">
+                    <span class="card-category">Data Engineering</span>
+                    <h3>Core Banking Lessons for Data Engineers</h3>
+                    <p>
+                      A distilled set of operational patterns and data practices
+                      learned from banking implementations—reliability,
+                      auditability, and data lineage for mission-critical
+                      systems.
+                    </p>
+                    <div class="card-meta">
+                      <span class="read-time">12 min read</span>
+                      <span class="coming-soon">Coming Soon</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="blog-preview-card">
+                  <div class="card-image">
+                    <img
+                      src="https://images.pexels.com/photos/17483867/pexels-photo-17483867.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                      alt="EdTech Product Principles"
+                    />
+                  </div>
+                  <div class="card-content">
+                    <span class="card-category">Product Strategy</span>
+                    <h3>Designing for Impact — EdTech Product Principles</h3>
+                    <p>
+                      Short playbook on prioritizing educational outcomes when
+                      building features: measurement-first experiments, teacher
+                      workflows, and accessibility considerations.
+                    </p>
+                    <div class="card-meta">
+                      <span class="read-time">6 min read</span>
+                      <span class="coming-soon">Coming Soon</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="blog-preview-card">
+                  <div class="card-image">
+                    <img
+                      src="https://images.pexels.com/photos/4732936/pexels-photo-4732936.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                      alt="SQL to Scalable Pipelines"
+                    />
+                  </div>
+                  <div class="card-content">
+                    <span class="card-category">Technical Guide</span>
+                    <h3>Quick Wins — SQL to Scalable Pipelines</h3>
+                    <p>
+                      A compact guide showing three migration approaches from
+                      legacy SQL reports to repeatable data pipelines, with
+                      trade-offs and implementation notes.
+                    </p>
+                    <div class="card-meta">
+                      <span class="read-time">10 min read</span>
+                      <span class="coming-soon">Coming Soon</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="blog-preview-card">
+                  <div class="card-image">
+                    <img
+                      src="https://images.pexels.com/photos/5926382/pexels-photo-5926382.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                      alt="Cloud Security Patterns"
+                    />
+                  </div>
+                  <div class="card-content">
+                    <span class="card-category">Security</span>
+                    <h3>Cloud Security Patterns for Financial Services</h3>
+                    <p>
+                      Essential security frameworks and compliance patterns for
+                      cloud deployments in regulated financial environments,
+                      with practical implementation examples.
+                    </p>
+                    <div class="card-meta">
+                      <span class="read-time">15 min read</span>
+                      <span class="coming-soon">Coming Soon</span>
+                    </div>
+                  </div>
+                </article>
+                <article class="blog-preview-card">
+                  <div class="card-image">
+                    <img
+                      src="https://images.pexels.com/photos/17483874/pexels-photo-17483874.png?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                      alt="Data Observability"
+                    />
+                  </div>
+                  <div class="card-content">
+                    <span class="card-category">Observability</span>
+                    <h3>Building Data Observability from Day One</h3>
+                    <p>
+                      How to implement monitoring, alerting, and data quality
+                      checks in modern data pipelines. Includes open-source
+                      tools and architectural patterns.
+                    </p>
+                    <div class="card-meta">
+                      <span class="read-time">11 min read</span>
+                      <span class="coming-soon">Coming Soon</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="blog-cta">
+                <div class="cta-content">
+                  <h3>Want the first post in your inbox?</h3>
+                  <p>
+                    Subscribe to early release updates or reach out to suggest a
+                    topic.
+                  </p>
+                  <div class="cta-actions1">
+                    <button class="btn btn-primary">
+                      Subscribe to Updates
+                    </button>
+                    <button class="btn btn-outline">Suggest a Topic</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section id="contact" class="contact-section">
+            <div class="contact-container1">
+              <div class="contact-content1">
+                <div class="contact-form-wrapper">
+                  <h2 class="section-title">Get in touch</h2>
+                  <p class="contact-intro">
+                    <span>
+                      For professional inquiries, collaborations, or speaking
+                      requests, email me at
+                    </span>
+                    <a href="mailto:michael.o.wahab@gmail.com?subject="></a>
+                  </p>
+                  <div>
+                    <a href="mailto:michael.o.wahab@gmail.com?subject=">
+                      <span>michael.o.wahab@gmail.com</span>
+                    </a>
+                  </div>
+                  <a href="mailto:michael.o.wahab@gmail.com?subject="></a>
+                  <span>
+                    . I respond to thoughtful messages within 48 hours.
+                  </span>
+                  <p></p>
+                  <form id="contactForm" class="contact-form1">
+                    <div class="form-group1">
+                      <label for="name">Name *</label>
+                      <input
+                        type="text"
+                        id="name"
+                        name="true"
+                        required="true"
+                      />
+                    </div>
+                    <div class="form-group1">
+                      <label for="email">Email *</label>
+                      <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required="true"
+                      />
+                    </div>
+                    <div class="form-group1">
+                      <label for="message">Message *</label>
+                      <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Briefly describe your project, timeline, and how we can work together."
+                        required="true"
+                      ></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                      Send Message
+                    </button>
+                    <p class="privacy-note">
+                      Your message is read only by Michael O. Wahab and stored
+                      securely. Contact details will never be shared without
+                      consent.
+                    </p>
+                  </form>
+                </div>
+                <div class="contact-info1">
+                  <div class="contact-details">
+                    <h3>Social</h3>
+                    <div class="social-links1">
+                      <a
+                        href="https://linkedin.com/in/mycrochipworld"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                      >
+                        <div
+                          target="_blank"
+                          rel="noopener"
+                          class="social-link1"
+                        >
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              stroke-width="2"
+                            >
+                              <path
+                                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2a2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6M2 9h4v12H2z"
+                              ></path>
+                              <circle cx="4" cy="4" r="2"></circle>
+                            </g>
+                          </svg>
+                          <span>LinkedIn</span>
+                        </div>
+                      </a>
+                      <a
+                        href="https://github.com/mycrochip"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                      >
+                        <div
+                          target="_blank"
+                          rel="noopener"
+                          class="social-link1"
+                        >
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              stroke-width="2"
+                            >
+                              <path
+                                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5c.08-1.25-.27-2.48-1-3.5c.28-1.15.28-2.35 0-3.5c0 0-1 0-3 1.5c-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5c-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"
+                              ></path>
+                              <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                            </g>
+                          </svg>
+                          <span>GitHub</span>
+                        </div>
+                      </a>
+                      <a
+                        href="https://twitter.com/mycrochip_world"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                      >
+                        <div
+                          target="_blank"
+                          rel="noopener"
+                          class="social-link1"
+                        >
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <path
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              stroke-width="2"
+                              d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6c2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4c-.9-4.2 4-6.6 7-3.8c1.1 0 3-1.2 3-1.2"
+                            ></path>
+                          </svg>
+                          <span>X (Twitter)</span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="contact-cta-card">
+                    <h3>Ready to build something reliable and scalable?</h3>
+                    <p>
+                      Send a message or attach a brief and I'll reply with next
+                      steps and availability.
+                    </p>
+                    <div class="contact-direct">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <path
+                            d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                          ></path>
+                          <rect
+                            width="20"
+                            height="16"
+                            x="2"
+                            y="4"
+                            rx="2"
+                          ></rect>
+                        </g>
+                      </svg>
+                      <a href="mailto:michael.o.wahab@gmail.com?subject=">
+                        <div><span>michael.o.wahab@gmail.com</span></div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <footer-wrapper class="footer-wrapper">
+          <!--Footer component-->
+          <div class="footer-container1">
+            <div class="footer-container2">
+              <div class="footer-container3">
+                <style>
+                  @keyframes floatOrb1 {
+                    0%,
+                    100% {
+                      transform: translate(0, 0) scale(1);
+                    }
+                    25% {
+                      transform: translate(50px, -30px) scale(1.1);
+                    }
+                    50% {
+                      transform: translate(-30px, 50px) scale(0.9);
+                    }
+                    75% {
+                      transform: translate(30px, 30px) scale(1.05);
+                    }
+                  }
+                  @keyframes floatOrb2 {
+                    0%,
+                    100% {
+                      transform: translate(0, 0) scale(1);
+                    }
+                    33% {
+                      transform: translate(-40px, 20px) scale(1.1);
+                    }
+                    66% {
+                      transform: translate(20px, -40px) scale(0.95);
+                    }
+                  }
+                </style>
+              </div>
+            </div>
+            <div class="footer-container4">
+              <div class="footer-container5">
+                <style>
+                  @media (prefers-reduced-motion: reduce) {
+                    .footer-gradient-orb-1,
+                    .footer-gradient-orb-2 {
+                      animation: none;
+                    }
+                    .footer-nav-link:hover,
+                    .footer-social-link:hover,
+                    .footer-contact-link:hover,
+                    .footer-back-to-top:hover {
+                      transform: none;
+                    }
+                  }
+                </style>
+              </div>
+            </div>
+            <div class="footer-container6">
+              <div class="footer-container7">
+                <script defer="" data-name="footer-interactions">
+                  (function () {
+                    // Back to top functionality
+                    const backToTopButton =
+                      document.getElementById("backToTop");
+
+                    function toggleBackToTop() {
+                      const scrollTop =
+                        window.pageYOffset ||
+                        document.documentElement.scrollTop;
+
+                      if (scrollTop > 500) {
+                        backToTopButton.classList.add("visible");
+                      } else {
+                        backToTopButton.classList.remove("visible");
+                      }
+                    }
+
+                    function scrollToTop() {
+                      window.scrollTo({
+                        top: 0,
+                        behavior: "smooth",
+                      });
+                    }
+
+                    // Event listeners
+                    window.addEventListener("scroll", toggleBackToTop);
+                    backToTopButton.addEventListener("click", scrollToTop);
+
+                    // Initial check
+                    toggleBackToTop();
+
+                    // Enhanced link interactions
+                    const footerLinks = document.querySelectorAll(
+                      ".footer-nav-link, .footer-social-link, .footer-contact-link"
+                    );
+
+                    footerLinks.forEach((link) => {
+                      link.addEventListener("mouseenter", function () {
+                        this.style.transform = "translateX(8px)";
+                      });
+
+                      link.addEventListener("mouseleave", function () {
+                        this.style.transform = "translateX(0)";
+                      });
+                    });
+
+                    // Staggered animation on scroll
+                    const observerOptions = {
+                      threshold: 0.1,
+                      rootMargin: "0px 0px -50px 0px",
+                    };
+
+                    const footerObserver = new IntersectionObserver(
+                      (entries) => {
+                        entries.forEach((entry, index) => {
+                          if (entry.isIntersecting) {
+                            setTimeout(() => {
+                              entry.target.style.opacity = "1";
+                              entry.target.style.transform = "translateY(0)";
+                            }, index * 100);
+                          }
+                        });
+                      },
+                      observerOptions
+                    );
+
+                    // Observe footer sections
+                    document
+                      .querySelectorAll(
+                        ".footer-brand, .footer-nav, .footer-contact, .footer-social"
+                      )
+                      .forEach((section) => {
+                        section.style.opacity = "0";
+                        section.style.transform = "translateY(30px)";
+                        section.style.transition = "all 0.6s ease-out";
+                        footerObserver.observe(section);
+                      });
+                  })();
+                </script>
+              </div>
+            </div>
+            <footer class="footer-main">
+              <div class="footer-content">
+                <div class="footer-container">
+                  <div class="footer-brand">
+                    <a href="index.html">
+                      <div class="footer-footer-logo footer-logo">
+                        <div class="footer-logo-text">
+                          <span>mycrochip</span>
+                        </div>
+                        <div class="footer-logo-initials">
+                          <span>M.O.W.</span>
+                        </div>
+                      </div>
+                    </a>
+                    <p class="footer-tagline">
+                      Cloud &amp; Data Enthusiast | Core Banking Analyst | ALX
+                      Fellow
+                    </p>
+                    <p class="footer-mission">
+                      "Driving educational and financial technology innovations
+                      across Africa through scalable, impactful solutions."
+                    </p>
+                  </div>
+                  <div class="footer-nav">
+                    <h3 class="footer-nav-title">Explore</h3>
+                    <ul class="footer-nav-list">
+                      <li class="footer-nav-item">
+                        <a href="#home">
+                          <div class="footer-nav-link">
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <g
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                              >
+                                <path
+                                  d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"
+                                ></path>
+                                <path
+                                  d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                ></path>
+                              </g>
+                            </svg>
+                            <span>Homepage</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="footer-nav-item">
+                        <a href="#portfolio">
+                          <div class="footer-nav-link">
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <g
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                              >
+                                <path
+                                  d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"
+                                ></path>
+                                <rect
+                                  width="20"
+                                  height="14"
+                                  x="2"
+                                  y="6"
+                                  rx="2"
+                                ></rect>
+                              </g>
+                            </svg>
+                            <span>Portfolio</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li class="footer-nav-item">
+                        <a href="#blog">
+                          <div class="footer-nav-link">
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"
+                              ></path>
+                            </svg>
+                            <span>Blog / Insights</span>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="footer-contact">
+                    <h3 class="footer-contact-title">Get In Touch</h3>
+                    <div class="footer-contact-info">
+                      <a href="mailto:michael.o.wahab@gmail.com?subject=">
+                        <div class="footer-contact-link">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              stroke-width="2"
+                            >
+                              <path
+                                d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                              ></path>
+                              <rect
+                                width="20"
+                                height="16"
+                                x="2"
+                                y="4"
+                                rx="2"
+                              ></rect>
+                            </g>
+                          </svg>
+                          <span>michael.o.wahab@gmail.com</span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="footer-social">
+                    <h3 class="footer-social-title">Connect</h3>
+                    <div class="footer-social-links">
+                      <a
+                        href="https://linkedin.com/in/mycrochipworld"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                      >
+                        <div
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label="LinkedIn Profile"
+                          class="footer-social-link"
+                        >
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              stroke-width="2"
+                            >
+                              <path
+                                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2a2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6M2 9h4v12H2z"
+                              ></path>
+                              <circle cx="4" cy="4" r="2"></circle>
+                            </g>
+                          </svg>
+                          <span>LinkedIn</span>
+                        </div>
+                      </a>
+                      <a
+                        href="https://github.com/mycrochip"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                      >
+                        <div
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label="GitHub Profile"
+                          class="footer-social-link"
+                        >
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              stroke-width="2"
+                            >
+                              <path
+                                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5c.08-1.25-.27-2.48-1-3.5c.28-1.15.28-2.35 0-3.5c0 0-1 0-3 1.5c-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5c-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"
+                              ></path>
+                              <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                            </g>
+                          </svg>
+                          <span>GitHub</span>
+                        </div>
+                      </a>
+                      <a
+                        href="https://twitter.com/mycrochip_world"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                      >
+                        <div
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label="Twitter Profile"
+                          class="footer-social-link"
+                        >
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <path
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              stroke-width="2"
+                              d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6c2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4c-.9-4.2 4-6.6 7-3.8c1.1 0 3-1.2 3-1.2"
+                            ></path>
+                          </svg>
+                          <span>Twitter</span>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                id="backToTop"
+                aria-label="Back to top"
+                class="footer-back-to-top"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="m5 12l7-7l7 7m-7 7V5"
+                  ></path>
+                </svg>
+              </button>
+              <div class="footer-bottom">
+                <div class="footer-bottom-container">
+                  <div class="footer-copyright">
+                    <p>©2025 Michael Oluwatobi Wahab. All rights reserved.</p>
+                  </div>
+                  <div class="footer-motto">
+                    <p>"Building tomorrow's solutions today"</p>
+                  </div>
+                </div>
+              </div>
+              <div class="footer-decoration">
+                <div class="footer-gradient-orb footer-gradient-orb-1"></div>
+                <div class="footer-gradient-orb footer-gradient-orb-2"></div>
+              </div>
+            </footer>
+          </div>
+        </footer-wrapper>
+        <a href="https://play.teleporthq.io/signup">
+          <div
+            aria-label="Sign up to TeleportHQ"
+            class="blog-insights-container19"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 19 21"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              class="blog-insights-icon50"
+            >
+              <path
+                d="M9.1017 4.64355H2.17867C0.711684 4.64355 -0.477539 5.79975 -0.477539 7.22599V13.9567C-0.477539 15.3829 0.711684 16.5391 2.17867 16.5391H9.1017C10.5687 16.5391 11.7579 15.3829 11.7579 13.9567V7.22599C11.7579 5.79975 10.5687 4.64355 9.1017 4.64355Z"
+                fill="#B23ADE"
+              ></path>
+              <path
+                d="M10.9733 12.7878C14.4208 12.7878 17.2156 10.0706 17.2156 6.71886C17.2156 3.3671 14.4208 0.649963 10.9733 0.649963C7.52573 0.649963 4.73096 3.3671 4.73096 6.71886C4.73096 10.0706 7.52573 12.7878 10.9733 12.7878Z"
+                fill="#FF5C5C"
+              ></path>
+              <path
+                d="M17.7373 13.3654C19.1497 14.1588 19.1497 15.4634 17.7373 16.2493L10.0865 20.5387C8.67402 21.332 7.51855 20.6836 7.51855 19.0968V10.5141C7.51855 8.92916 8.67402 8.2807 10.0865 9.07221L17.7373 13.3654Z"
+                fill="#2874DE"
+              ></path>
+            </svg>
+            <span class="blog-insights-text70">Built in TeleportHQ</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>

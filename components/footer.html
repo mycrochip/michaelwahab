@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Carefree Slow Stinkbug</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}pre {  white-space: normal;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 1rem;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: undefined;
+        text-transform: undefined;
+        letter-spacing: normal;
+        line-height: 1.55;
+        color: var(--color-on-surface);
+        background: var(--color-surface);
+
+        fill: var(--color-on-surface);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="../style.css" />
+    <div>
+      <link href="./footer.css" rel="stylesheet" />
+      <div class="footer-container1">
+        <div class="footer-container2">
+          <div class="footer-container3">
+            <style>
+                      @keyframes floatOrb1 {0%,100% {transform: translate(0, 0) scale(1);}
+              25% {transform: translate(50px, -30px) scale(1.1);}
+              50% {transform: translate(-30px, 50px) scale(0.9);}
+              75% {transform: translate(30px, 30px) scale(1.05);}}@keyframes floatOrb2 {0%,100% {transform: translate(0, 0) scale(1);}
+              33% {transform: translate(-40px, 20px) scale(1.1);}
+              66% {transform: translate(20px, -40px) scale(0.95);}}
+            </style>
+          </div>
+        </div>
+        <div class="footer-container4">
+          <div class="footer-container5">
+            <style>
+              @media (prefers-reduced-motion: reduce) {
+              .footer-gradient-orb-1, .footer-gradient-orb-2 {
+                animation: none;
+              }
+              .footer-nav-link:hover, .footer-social-link:hover, .footer-contact-link:hover, .footer-back-to-top:hover {
+                transform: none;
+              }
+              }
+            </style>
+          </div>
+        </div>
+        <div class="footer-container6">
+          <div class="footer-container7">
+            <script defer="" data-name="footer-interactions">
+              (function(){
+                // Back to top functionality
+                const backToTopButton = document.getElementById('backToTop')
+
+                function toggleBackToTop() {
+                  const scrollTop = window.pageYOffset || document.documentElement.scrollTop
+
+                  if (scrollTop > 500) {
+                    backToTopButton.classList.add('visible')
+                  } else {
+                    backToTopButton.classList.remove('visible')
+                  }
+                }
+
+                function scrollToTop() {
+                  window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth',
+                  })
+                }
+
+                // Event listeners
+                window.addEventListener('scroll', toggleBackToTop)
+                backToTopButton.addEventListener('click', scrollToTop)
+
+                // Initial check
+                toggleBackToTop()
+
+                // Enhanced link interactions
+                const footerLinks = document.querySelectorAll(
+                  '.footer-nav-link, .footer-social-link, .footer-contact-link'
+                )
+
+                footerLinks.forEach((link) => {
+                  link.addEventListener('mouseenter', function () {
+                    this.style.transform = 'translateX(8px)'
+                  })
+
+                  link.addEventListener('mouseleave', function () {
+                    this.style.transform = 'translateX(0)'
+                  })
+                })
+
+                // Staggered animation on scroll
+                const observerOptions = {
+                  threshold: 0.1,
+                  rootMargin: '0px 0px -50px 0px',
+                }
+
+                const footerObserver = new IntersectionObserver((entries) => {
+                  entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                      setTimeout(() => {
+                        entry.target.style.opacity = '1'
+                        entry.target.style.transform = 'translateY(0)'
+                      }, index * 100)
+                    }
+                  })
+                }, observerOptions)
+
+                // Observe footer sections
+                document
+                  .querySelectorAll(
+                    '.footer-brand, .footer-nav, .footer-contact, .footer-social'
+                  )
+                  .forEach((section) => {
+                    section.style.opacity = '0'
+                    section.style.transform = 'translateY(30px)'
+                    section.style.transition = 'all 0.6s ease-out'
+                    footerObserver.observe(section)
+                  })
+              })()
+            </script>
+          </div>
+        </div>
+        <footer class="footer-main">
+          <div class="footer-content">
+            <div class="footer-container">
+              <div class="footer-brand">
+                <a href="index.html">
+                  <div class="footer-footer-logo footer-logo">
+                    <div class="footer-logo-text"><span>mycrochip</span></div>
+                    <div class="footer-logo-initials"><span>M.O.W.</span></div>
+                  </div>
+                </a>
+                <p class="footer-tagline">
+                  Cloud &amp; Data Enthusiast | Core Banking Analyst | ALX
+                  Fellow
+                </p>
+                <p class="footer-mission">
+                  "Driving educational and financial technology innovations
+                  across Africa through scalable, impactful solutions."
+                </p>
+              </div>
+              <div class="footer-nav">
+                <h3 class="footer-nav-title">Explore</h3>
+                <ul class="footer-nav-list">
+                  <li class="footer-nav-item">
+                    <a href="#home">
+                      <div class="footer-nav-link">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <g
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                          >
+                            <path
+                              d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"
+                            ></path>
+                            <path
+                              d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                            ></path>
+                          </g>
+                        </svg>
+                        <span>Homepage</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="footer-nav-item">
+                    <a href="#portfolio">
+                      <div class="footer-nav-link">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <g
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                          >
+                            <path
+                              d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"
+                            ></path>
+                            <rect
+                              width="20"
+                              height="14"
+                              x="2"
+                              y="6"
+                              rx="2"
+                            ></rect>
+                          </g>
+                        </svg>
+                        <span>Portfolio</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="footer-nav-item">
+                    <a href="#blog">
+                      <div class="footer-nav-link">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"
+                          ></path>
+                        </svg>
+                        <span>Blog / Insights</span>
+                      </div>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="footer-contact">
+                <h3 class="footer-contact-title">Get In Touch</h3>
+                <div class="footer-contact-info">
+                  <a href="mailto:michael.o.wahab@gmail.com?subject=">
+                    <div class="footer-contact-link">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <path
+                            d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                          ></path>
+                          <rect
+                            width="20"
+                            height="16"
+                            x="2"
+                            y="4"
+                            rx="2"
+                          ></rect>
+                        </g>
+                      </svg>
+                      <span>michael.o.wahab@gmail.com</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div class="footer-social">
+                <h3 class="footer-social-title">Connect</h3>
+                <div class="footer-social-links">
+                  <a
+                    href="https://linkedin.com/in/mycrochipworld"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <div
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="LinkedIn Profile"
+                      class="footer-social-link"
+                    >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <path
+                            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2a2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6M2 9h4v12H2z"
+                          ></path>
+                          <circle cx="4" cy="4" r="2"></circle>
+                        </g>
+                      </svg>
+                      <span>LinkedIn</span>
+                    </div>
+                  </a>
+                  <a
+                    href="https://github.com/mycrochip"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <div
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="GitHub Profile"
+                      class="footer-social-link"
+                    >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <g
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                        >
+                          <path
+                            d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5c.08-1.25-.27-2.48-1-3.5c.28-1.15.28-2.35 0-3.5c0 0-1 0-3 1.5c-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5c-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"
+                          ></path>
+                          <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                        </g>
+                      </svg>
+                      <span>GitHub</span>
+                    </div>
+                  </a>
+                  <a
+                    href="https://twitter.com/mycrochip_world"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <div
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Twitter Profile"
+                      class="footer-social-link"
+                    >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6c2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4c-.9-4.2 4-6.6 7-3.8c1.1 0 3-1.2 3-1.2"
+                        ></path>
+                      </svg>
+                      <span>Twitter</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button
+            id="backToTop"
+            aria-label="Back to top"
+            class="footer-back-to-top"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="m5 12l7-7l7 7m-7 7V5"
+              ></path>
+            </svg>
+          </button>
+          <div class="footer-bottom">
+            <div class="footer-bottom-container">
+              <div class="footer-copyright">
+                <p>©2025 Michael Oluwatobi Wahab. All rights reserved.</p>
+              </div>
+              <div class="footer-motto">
+                <p>"Building tomorrow's solutions today"</p>
+              </div>
+            </div>
+          </div>
+          <div class="footer-decoration">
+            <div class="footer-gradient-orb footer-gradient-orb-1"></div>
+            <div class="footer-gradient-orb footer-gradient-orb-2"></div>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

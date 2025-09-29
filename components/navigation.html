@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Carefree Slow Stinkbug</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}pre {  white-space: normal;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 1rem;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: undefined;
+        text-transform: undefined;
+        letter-spacing: normal;
+        line-height: 1.55;
+        color: var(--color-on-surface);
+        background: var(--color-surface);
+
+        fill: var(--color-on-surface);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="../style.css" />
+    <div>
+      <link href="./navigation.css" rel="stylesheet" />
+      <div class="navigation-container1">
+        <div class="navigation-container2">
+          <div class="navigation-container3">
+            <script defer="" data-name="navigation">
+              (function(){
+                // Mobile menu toggle functionality
+                const mobileToggle = document.getElementById('mobileToggle')
+                const mobileMenuOverlay = document.getElementById('mobileMenuOverlay')
+
+                function toggleMobileMenu() {
+                  mobileToggle.classList.toggle('active')
+                  mobileMenuOverlay.classList.toggle('active')
+                  document.body.style.overflow = mobileMenuOverlay.classList.contains(
+                    'active'
+                  )
+                    ? 'hidden'
+                    : ''
+                }
+
+                mobileToggle.addEventListener('click', toggleMobileMenu)
+
+                // Close mobile menu when clicking overlay
+                mobileMenuOverlay.addEventListener('click', (e) => {
+                  if (e.target === mobileMenuOverlay) {
+                    toggleMobileMenu()
+                  }
+                })
+
+                // Close mobile menu when clicking on links
+                const mobileLinks = document.querySelectorAll('.navigation-mobile-link')
+                mobileLinks.forEach((link) => {
+                  link.addEventListener('click', () => {
+                    if (mobileMenuOverlay.classList.contains('active')) {
+                      toggleMobileMenu()
+                    }
+                  })
+                })
+
+                // Theme toggle functionality
+                const themeToggle = document.getElementById('themeToggle')
+                let isDark =
+                  localStorage.getItem('theme') === 'dark' ||
+                  (!localStorage.getItem('theme') &&
+                    window.matchMedia('(prefers-color-scheme: dark)').matches)
+
+                function setTheme(dark) {
+                  isDark = dark
+                  document.documentElement.classList.toggle('dark-theme', dark)
+                  themeToggle.classList.toggle('dark', dark)
+                  localStorage.setItem('theme', dark ? 'dark' : 'light')
+                }
+
+                // Initialize theme
+                setTheme(isDark)
+
+                themeToggle.addEventListener('click', () => {
+                  setTheme(!isDark)
+                })
+
+                // Navigation scroll effect
+                let lastScrollY = window.scrollY
+                const navigation = document.querySelector('.navigation-main')
+
+                window.addEventListener('scroll', () => {
+                  const currentScrollY = window.scrollY
+
+                  // Add scrolled class for background opacity
+                  if (currentScrollY > 50) {
+                    navigation.classList.add('scrolled')
+                  } else {
+                    navigation.classList.remove('scrolled')
+                  }
+
+                  lastScrollY = currentScrollY
+                })
+
+                // Close mobile menu on escape key
+                document.addEventListener('keydown', (e) => {
+                  if (e.key === 'Escape' && mobileMenuOverlay.classList.contains('active')) {
+                    toggleMobileMenu()
+                  }
+                })
+
+                // Handle resize to close mobile menu on larger screens
+                window.addEventListener('resize', () => {
+                  if (
+                    window.innerWidth > 991 &&
+                    mobileMenuOverlay.classList.contains('active')
+                  ) {
+                    toggleMobileMenu()
+                  }
+                })
+              })()
+            </script>
+          </div>
+        </div>
+        <nav class="navigation-main">
+          <div class="navigation-container">
+            <a href="index.html">
+              <div
+                aria-label="mycrochip homepage"
+                class="navigation-navigation-logo navigation-logo"
+              >
+                <div class="navigation-logo-symbol">
+                  <span class="navigation-logo-text">MOW</span>
+                </div>
+                <div class="navigation-brand-text">
+                  <span class="navigation-brand-name">mycrochip</span>
+                </div>
+              </div>
+            </a>
+            <div class="navigation-menu">
+              <ul class="navigation-list">
+                <li class="navigation-item">
+                  <a href="portfolio.html">
+                    <div class="navigation-navigation-link1 navigation-link">
+                      <span>Portfolio</span>
+                    </div>
+                  </a>
+                </li>
+                <li class="navigation-item">
+                  <a href="blog-insights.html">
+                    <div class="navigation-navigation-link2 navigation-link">
+                      <span>Blog / Insights</span>
+                    </div>
+                  </a>
+                </li>
+                <li class="navigation-item">
+                  <a href="#about">
+                    <div class="navigation-link"><span>About</span></div>
+                  </a>
+                </li>
+                <li class="navigation-item">
+                  <a href="#contact">
+                    <div class="navigation-link"><span>Contact</span></div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="navigation-actions">
+              <button
+                id="themeToggle"
+                aria-label="Toggle dark/light theme"
+                class="navigation-theme-toggle"
+              >
+                <div
+                  class="navigation-navigation-theme-icon1 navigation-theme-light"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    >
+                      <circle cx="12" cy="12" r="4"></circle>
+                      <path
+                        d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+                      ></path>
+                    </g>
+                  </svg>
+                </div>
+                <div class="navigation-navigation-theme-icon2">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+                    ></path>
+                  </svg>
+                </div>
+              </button>
+              <button
+                id="mobileToggle"
+                aria-label="Toggle navigation menu"
+                class="navigation-mobile-toggle"
+              >
+                <div
+                  class="navigation-navigation-mobile-icon1 navigation-mobile-menu"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M4 5h16M4 12h16M4 19h16"
+                    ></path>
+                  </svg>
+                </div>
+                <div class="navigation-navigation-mobile-icon2">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M18 6L6 18M6 6l12 12"
+                    ></path>
+                  </svg>
+                </div>
+              </button>
+            </div>
+          </div>
+          <div id="mobileMenuOverlay" class="navigation-mobile-menu-overlay">
+            <div class="navigation-mobile-menu-content">
+              <ul class="navigation-mobile-list">
+                <li class="navigation-mobile-item">
+                  <a href="#">
+                    <div class="navigation-mobile-link">
+                      <span>Portfolio</span>
+                    </div>
+                  </a>
+                </li>
+                <li class="navigation-mobile-item">
+                  <a href="#">
+                    <div class="navigation-mobile-link">
+                      <span>Blog / Insights</span>
+                    </div>
+                  </a>
+                </li>
+                <li class="navigation-mobile-item">
+                  <a href="#about">
+                    <div class="navigation-mobile-link"><span>About</span></div>
+                  </a>
+                </li>
+                <li class="navigation-mobile-item">
+                  <a href="#contact">
+                    <div class="navigation-mobile-link">
+                      <span>Contact</span>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </body>
+</html>
